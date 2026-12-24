@@ -4347,3 +4347,8 @@
 [2026-12-23T22:51:57.619989Z] Prompt generation FAILED: RuntimeError: HTTP 401: {"error":{"message":"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.","type":"insufficient_quota","code":401}}
 
 [2026-12-23] Skipping run: daily quota reached (count=5, target=5).
+[2026-12-24] New day: target_runs=1
+[2026-12-24] Proceeding with run #1 of target 1.
+[2026-12-24T03:12:54.236215Z] Prompt generation FAILED: RuntimeError: HTTP 401: {"error":{"message":"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.","type":"insufficient_quota","code":401}}
+
+[2026-12-24] Skipping run: daily quota reached (count=1, target=1).
